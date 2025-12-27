@@ -17,8 +17,13 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "TechCouples | Driving Digital Transformation",
+    default: "TechCouples | Digital Solutions for Empowering Businesses.",
     template: "%s | TechCouples",
+  },
+  icons: {
+    icon: "/favicon.ico",
+    shortcut: "/favicon.ico",
+    apple: "/apple-touch-icon.png",
   },
   description:
     "TechCouples is a technology consulting and development company delivering scalable web, mobile, cloud, AI, and enterprise solutions for startups and enterprises.",

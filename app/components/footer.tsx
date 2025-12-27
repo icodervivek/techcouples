@@ -5,6 +5,7 @@ import Link from "next/link";
 import { motion } from "framer-motion";
 import { FaGithub, FaInstagram, FaLinkedin } from "react-icons/fa";
 import { FaX } from "react-icons/fa6";
+import Image from "next/image";
 
 export default function Footer(): JSX.Element {
   return (
@@ -27,10 +28,21 @@ export default function Footer(): JSX.Element {
           transition={{ duration: 0.5 }}
           viewport={{ once: true }}
         >
-          <h2 className="text-2xl font-bold text-white">TechCouples</h2>
-          <p className="text-sm text-gray-400 mt-3 leading-relaxed">
-            Building scalable, secure, and high-performance digital solutions
-            for startups and enterprises.
+          <div className="flex items-center gap-3">
+            <Image
+              src="/logo.png"
+              alt="Tech Couples"
+              width={40}
+              height={40}
+              className="object-contain"
+            />
+            <h2 className="text-xl font-extrabold tracking-[0.25em] text-white">
+              Tech Couples
+            </h2>
+          </div>
+
+          <p className="text-sm text-gray-400 mt-4 leading-relaxed max-w-xs tracking-normal">
+            Digital Solutions for Empowering Businesses.
           </p>
         </motion.div>
 
